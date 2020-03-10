@@ -5,9 +5,13 @@ This is a starting document that will help us build the mobile/desktop friendly 
 For collaborators add to this wiki with what your working on. Be that wireframes, drawings, or documentation of the what your working on. I've begun some of the front-end portion of the wiki. 
 
 Current Jobs:
-*Jonathan - Front-End Development/Product Ownership/Planning/Web Application
-*Ryan - Search Algorithms/Web Applications
-*Khaja - Backend Systems/ SQL Server or MySQL your choice
-*Ethan - Backend Systems/Search Algorithms
+
+Jonathan - Front-End Development/Product Ownership/Planning/Web Application
+
+Ryan - Search Algorithms/Web Applications
+
+Khaja - Backend Systems/ SQL Server or MySQL your choice
+
+Ethan - Backend Systems/Search Algorithms
 
 If anyone has an issue regards the current job division, edit this page and send a discord in general chat. We'll chat. -Jonathan
