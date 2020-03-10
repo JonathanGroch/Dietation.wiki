@@ -4,4 +4,4 @@ This is the current mobile friendly homepage wireframe
 This is the current mobile friendly create_filter page wireframe
 [[https://pasteboard.co/IYsC6oR.png]]
 
-![Mobile Friendly](https://pasteboard.co/IYsBRN9.png)
+<img src="https://pasteboard.co/IYsBRN9.png" />
